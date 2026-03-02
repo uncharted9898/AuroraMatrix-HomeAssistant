@@ -1,0 +1,236 @@
+set_output:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    output:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 8
+          mode: box
+    input:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 8
+          mode: box
+set_route_map:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    outputs:
+      required: true
+      description: "Per output: 1..N routes that input, 0 un-routes that output, X ignores/keeps current output route unchanged."
+      example: [1, "X", 2, 0, 1, "X", 3, 4]
+      selector:
+        object:
+refresh:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+preset_recall:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    preset:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 16
+          mode: box
+preset_store:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    preset:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 16
+          mode: box
+vccout_toggle:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    output:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 8
+          mode: box
+factory_default:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    confirm:
+      required: true
+      selector:
+        boolean:
+set_ip_address:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    ip:
+      required: true
+      selector:
+        text:
+    confirm:
+      required: true
+      selector:
+        boolean:
+keypad_lock:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    enabled:
+      required: true
+      selector:
+        boolean:
+set_hdcp_in:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    inputs:
+      required: true
+      example: [true, false, true, true]
+      selector:
+        object:
+set_input_label:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    input:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 8
+          mode: box
+    label:
+      required: true
+      selector:
+        text:
+set_output_label:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    output:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 8
+          mode: box
+    label:
+      required: true
+      selector:
+        text:
+set_preset_label:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    preset:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 16
+          mode: box
+    label:
+      required: true
+      selector:
+        text:
+refresh_labels:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+edid_read:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    input:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 8
+          mode: box
+edid_write:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    input:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 8
+          mode: box
+    bytes:
+      required: false
+      example: ["00", "FF", "AA", "55"]
+      selector:
+        object:
+    hex_string:
+      required: false
+      example: "00FFAABB..."
+      selector:
+        text:
+edid_learn:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    map:
+      required: true
+      example: ["3", "1", "X", "F"]
+      selector:
+        object:
+edid_auto:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        text:
+    enabled:
+      required: true
+      selector:
+        boolean:

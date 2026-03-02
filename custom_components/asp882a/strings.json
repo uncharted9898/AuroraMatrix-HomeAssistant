@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Aurora ASP-882A",
+        "description": "Configure connection to the matrix",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "timeout": "Timeout (seconds)",
+          "poll_interval": "Poll interval (seconds)",
+          "keepalive": "Enable keepalive",
+          "username": "Username",
+          "password": "Password",
+          "transport": "Transport (auto/http_cgi/telnet)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to device",
+      "invalid_auth": "Invalid username or password"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "timeout": "Timeout (seconds)",
+          "poll_interval": "Poll interval (seconds)",
+          "keepalive": "Enable keepalive",
+          "show_route_labels": "Show input labels in routing selects",
+          "username": "Username",
+          "password": "Password",
+          "transport": "Transport (auto/http_cgi/telnet)"
+        }
+      }
+    }
+  }
+}

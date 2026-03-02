@@ -1,0 +1,15 @@
+{
+  "domain": "asp882a",
+  "name": "Aurora Matrix (ASP-882A/ASP-442A)",
+  "version": "0.1.8",
+  "documentation": "https://github.com/AuroraMatrix-HA/AuroraMatrix-HA#readme",
+  "issue_tracker": "https://github.com/AuroraMatrix-HA/AuroraMatrix-HA/issues",
+  "dependencies": [],
+  "requirements": [],
+  "config_flow": true,
+  "iot_class": "local_push",
+  "integration_type": "device",
+  "codeowners": [
+    "@AuroraMatrix-HA"
+  ]
+}
